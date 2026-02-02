@@ -1,0 +1,16 @@
+{
+  "name": "sawa-bill-generator",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "echo 'Run locally using a static server or dev environment' && exit 0",
+    "build": "echo 'No build step required for ESM-based static deployment' && exit 0"
+  },
+  "dependencies": {
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "lucide-react": "^0.563.0",
+    "jspdf": "^2.5.1",
+    "jspdf-autotable": "^5.0.7"
+  }
+}
